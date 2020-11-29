@@ -1,1 +1,0 @@
-(C) Camilo Rey Torres
